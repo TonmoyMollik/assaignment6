@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- google font  -->
+  <!-- font-awesome cdn link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- tailwind and daisyUI link -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <!-- raw css link-->
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+  <!-- header section -->
+  <header>
+    <div class="navbar lg:w-3/4 mx-auto px-4 bg-white">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+            </svg>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a>About</a></li>
+            <li><a>Contact</a></li>
+          </ul>
+        </div>
+        <a class="btn btn-ghost text-xl font-bold text-[#4F39F6]">SwiftCart</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu text-gray-700 font-semibold menu-horizontal px-1">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a class="btn text-gray-700"><i class="fa-solid fa-cart-shopping"></i></a>
+      </div>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section
+    class="bg-[linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('./Assets/banner-image.png')]  bg-cover bg-center">
+    <div class="md:w-3/4 mx-auto py-40 px-4 md:px-0">
+      <div class="space-y-4 lg:w-3/5">
+        <h1 class="text-3xl md:text-5xl font-bold text-gray-300">Best Collection For You</h1>
+        <p class="text-md md:text-xl text-gray-300">
+          Discover the latest trends in fashion, electronics, and more. Shop with confidence and style at
+          SwiftCart.
+        </p>
+        <button class="btn btn-primary btn-md md:btn-lg">Shop Now</button>
+      </div>
+
+    </div>
+  </section>
+  <!-- Choose us section -->
+  <section class="bg-gray-100 py-16">
+    <div class="text-center py-8 md:py-12 space-y-3 px-4">
+      <h3 class="text-2xl md:text-3xl font-bold">Why Choose Us</h3>
+      <p class="text-lg font-semibold text-gray-500">We provide the best Shopping experience with top notch services</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 px-4 md:w-3/4 mx-auto">
+      <div class="space-y-4 bg-gray-50 rounded-2xl shadow-sm p-6">
+
+        <a class="inline-flex p-3 border-4 border-solid border-white shadow-sm text-indigo-600 rounded-xl bg-[#EEF2FF]">
+          <i class="fa-solid fa-truck text-2xl"></i>
+
+        </a>
+
+        <h5 class="text-xl font-medium">Fast Delivery</h5>
+
+        <p class="text-gray-500 leading-relaxed">
+          Get your orders delivered to your doorstep quickly and efficiently
+        </p>
+
+      </div>
+      <div class="space-y-3 bg-gray-50 rounded-2xl shadow-sm p-6">
+
+        <a class="inline-flex p-3 border-4 border-solid border-white shadow-sm text-indigo-600 rounded-xl bg-[#EEF2FF]">
+
+          <i class="fa-regular fa-headphones text-2xl"></i>
+        </a>
+
+        <h5 class="text-xl font-medium">24/7 Support</h5>
+
+        <p class="text-gray-500 leading-relaxed">
+          Our support team is available around the clock to assist you.
+        </p>
+
+      </div>
+
+      <div class="space-y-4 bg-gray-50 rounded-2xl shadow-sm p-6">
+
+        <a class="inline-flex p-3 border-4 border-solid border-white shadow-sm text-indigo-600 rounded-xl bg-[#EEF2FF]">
+
+          <i class="fa-solid fa-house-circle-check text-2xl"></i>
+        </a>
+
+        <h5 class="text-xl font-medium">Secure Payment</h5>
+
+        <p class="text-gray-500 leading-relaxed">
+          Experience safe and secure transactions with our encrypted payment system
+        </p>
+
+      </div>
+      <div class="space-y-4 bg-gray-50 rounded-2xl shadow-sm p-6">
+
+        <a class="inline-flex p-3 border-4 border-solid border-white shadow-sm text-indigo-600 rounded-xl bg-[#EEF2FF]">
+
+          <i class="fa-solid fa-recycle text-2xl"></i>
+
+        </a>
+
+        <h5 class="text-xl font-medium">Easy Returns</h5>
+
+        <p class="text-gray-500 leading-relaxed">
+          Not satisfied ? Return your products easy within 30 days.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending product section -->
+  <section>
+    <div class="w-3/4 mx-auto">
+      <h3 class="text-3xl font-bold mt-5">Trending Now</h3>
+    </div>
+    <div id="cloth" class="md:w-3/4 px-4 py-8 mx-auto gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+    </div>
+  </section>
+
+
+  
+
+
+  <!-- Footer section -->
+  <section class="bg-[#1E2939]">
+    <footer class="w-3/4 mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-gray-400 py-10">
+      <div class="flex flex-col gap-1">
+        <a href="#">
+          <h6 class="font-bold text-[#422AD5] text-xl">SwiftCart</h6>
+        </a>
+        <p class="text-md font-medium">
+          Your one-stop shop for all your fashion and lifestyle needs. Quality products, fast delivery, and excellent
+          support.
+        </p>
+      </div>
+      <nav class="flex flex-col gap-1">
+        <h6 class="footer-title">Quick Links</h6>
+        <a class="link link-hover">Home</a>
+        <a class="link link-hover">Products</a>
+        <a class="link link-hover">About</a>
+        <a class="link link-hover">Contact</a>
+      </nav>
+      <nav class="flex flex-col gap-1">
+        <h6 class="footer-title">Support</h6>
+        <a class="link link-hover">FAQ</a>
+        <a class="link link-hover">Shipping</a>
+        <a class="link link-hover">Returns</a>
+        <a class="link link-hover">Privacy Policy</a>
+      </nav>
+      <div class="">
+        <form class="flex flex-col gap-1">
+          <h6 class="footer-title">Subscribe to our Newsletter</h6>
+          <p>The latest news, articles, and resources, sent to your inbox weekly.</p>
+          <fieldset class="w-70">
+            <label>Enter your email address</label>
+            <div class="join">
+              <input type="text" placeholder="username@site.com" class="input input-bordered join-item " />
+              <button class="btn btn-primary join-item">Subscribe</button>
+            </div>
+          </fieldset>
+
+        </form>
+      </div>
+    </footer>
+    <hr class="border-t w-3/4 mx-auto border-gray-500">
+    <footer class="footer w-3/4 mx-auto sm:footer-horizontal  text-gray-400 items-center p-4">
+      <aside class="grid-flow-col items-center">
+        <p>
+          Copyright © <span id="year"></span> - All rights reserved
+        </p>
+      </aside>
+      <nav class="grid-flow-col gap-4 md:place-self-center md:justify-self-end">
+        <a href="#">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+      </nav>
+    </footer>
+  </section>
+
+
+
+
+  <script src="./index.js">
+  </script>
+</body>
+
+</html>
